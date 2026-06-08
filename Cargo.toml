@@ -1,0 +1,25 @@
+[package]
+name = "sumcheck"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "sumcheck"
+path = "src/lib.rs"
+
+#[[bin]]
+#name = "sumcheck"
+#path = "src/main.rs"
+
+[dependencies]
+rand = "0.8"
+
+[dev-dependencies]
+rand = "0.8"
+proptest = "1"
+
+[target."cfg(hax)".dependencies]
+hax-lib = { git = "https://github.com/hacspec/hax", version = "0.3.6" }
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(hax)'] }

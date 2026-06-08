@@ -1,0 +1,5 @@
+/target
+/.fstar-cache/
+/Cargo.lock
+/proofs/fstar/extraction/.depend
+/proofs/fstar/extraction/hax.fst.config.json
